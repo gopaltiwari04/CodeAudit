@@ -29,7 +29,7 @@ else:
 
 # 1. Page Configuration
 st.set_page_config(
-    page_title="Deplag AI Workspace",
+    page_title="Fuh Naw🥀",
     layout="wide"
 )
 
@@ -133,13 +133,13 @@ To completely break any AST and control flow similarity tracking, apply the foll
    - Invert conditional flags and logic barriers (e.g., change `if (isValid)` to `if (!isInvalid)` and swap the corresponding 'true' and 'false' code blocks).
    - Reorder independent execution statements where the sequence does not impact the final state or output.
 
-CRITICAL CONSTRAINT: 
+CRITICAL CONSTRAINTS: 
+- Target Language: {target_language}
 - Maintain absolute algorithmic purity. The underlying time and space complexity should remain functionally viable, and it must pass 100% of the exact same test cases as the original code. 
 - Do not add random dead code or junk code; instead, alter the authentic, functional path of the execution.
-- Provide only the executable, clean refactored code without markdown commentary explaining what you changed.
-
-The code shouldn't have any superficial similarities to the original. The more it looks like it was written by a completely different developer with a different coding style, the better. The goal is to make it unrecognizable to plagiarism detectors while ensuring it remains fully functional and semantically identical. Also, no comments in the code.
-
+- The code shouldn't have any superficial similarities to the original. Make it completely unrecognizable to plagiarism detectors while ensuring it remains fully functional. 
+- Strip ALL comments from the code.
+- FORMATTING STRICT RULE: Provide ONLY the executable, clean refactored code. YOU MUST wrap the entire output in standard markdown triple backticks (e.g., ```cpp ... ```) with no other conversational text explaining what you changed.
 """
 
 if submit_button:
